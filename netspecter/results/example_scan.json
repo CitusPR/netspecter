@@ -1,0 +1,17 @@
+[
+    {
+        "ip": "192.168.0.1",
+        "hostname": "router",
+        "open_ports": [80, 443]
+    },
+    {
+        "ip": "192.168.0.10",
+        "hostname": "desktop-pc",
+        "open_ports": [445]
+    },
+    {
+        "ip": "192.168.0.15",
+        "hostname": "printer",
+        "open_ports": [80]
+    }
+]

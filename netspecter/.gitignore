@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+results/*
+!results/example_scan.json
